@@ -1,0 +1,25 @@
+# This file keeps the db_folder directory in git
+
+# Place your person folders with face images here
+
+# Example structure:
+
+# db_folder/
+
+# ├── person1/
+
+# │ ├── photo1.jpg
+
+# │ ├── photo2.jpg
+
+# │ └── photo3.jpg
+
+# ├── person2/
+
+# │ ├── image1.jpg
+
+# │ └── image2.jpg
+
+# └── person3/
+
+# └── face.jpg
