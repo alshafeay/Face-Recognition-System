@@ -231,13 +231,6 @@ Process multiple images or videos programmatically by modifying the `main()` fun
 - Optimize image resolution for your use case
 - Consider model quantization for edge deployment
 
-## 🤝 Contributing
-
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/amazing-feature`)
-3. Commit your changes (`git commit -m 'Add amazing feature'`)
-4. Push to the branch (`git push origin feature/amazing-feature`)
-5. Open a Pull Request
 
 ## 📄 License
 
@@ -250,15 +243,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - [VGGFace2](https://www.robots.ox.ac.uk/~vgg/data/vgg_face2/) for pre-trained weights
 - DEPI program for educational support
 
-## 📞 Support
 
-For questions and support:
-
-- Create an issue on GitHub
-- Contact the development team
-- Check the documentation for troubleshooting guides
-
----
 
 **⚡ Built with modern deep learning technologies for robust face recognition**
 "# Face-Recognition-System" 
